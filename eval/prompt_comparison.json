@@ -1,0 +1,18 @@
+{
+  "v1_基础版": {
+    "faithfulness": 0.71372525954305,
+    "answer_relevancy": 0.6998898782165848
+  },
+  "v2_严格版": {
+    "faithfulness": 0.8450118203309692,
+    "answer_relevancy": 0.6550975493908534
+  },
+  "v3_思考版": {
+    "faithfulness": 0.8080764541971439,
+    "answer_relevancy": 0.7081539041742159
+  },
+  "v4_结构化版": {
+    "faithfulness": 0.7769576719576718,
+    "answer_relevancy": 0.7184716550131706
+  }
+}
